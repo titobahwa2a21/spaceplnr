@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "SpacePlnr",
+    "slug": "spaceplnr",
+    "scheme": "spaceplnr",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.spaceplnr",
+      "usesAppleSignIn": true
+    },
+    "android": {
+      "package": "com.yourcompany.spaceplnr"
+    },
+    "plugins": ["expo-router", "expo-apple-authentication"],
+    "extra": {
+      "eas": {
+        "projectId": "replace-with-eas-project-id"
+      }
+    }
+  }
+}
